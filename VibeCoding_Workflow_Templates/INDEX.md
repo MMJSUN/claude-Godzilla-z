@@ -1,6 +1,6 @@
 # VibeCoding 工作流程模板索引
 
-> **版本:** v3.1 | **更新:** 2026-05-26
+> **版本:** v3.2 | **更新:** 2026-07-06
 
 ---
 
@@ -11,6 +11,7 @@
 | # | 檔名 | 用途 |
 | :---: | :--- | :--- |
 | 01 | [workflow_manual.md](./01_workflow_manual.md) | 開發流程使用說明書，完整流程與 MVP 模式選擇 |
+| — | [output_style.md](./output_style.md) | Claude Code Output Styles 配置指南，將 SDD/BDD/TDD 流程固化為可切換的輸出風格 |
 
 ### 階段 1: 規劃 (02-03)
 
@@ -80,8 +81,8 @@ graph LR
 
 | 角色 | 常用模板 |
 | :--- | :--- |
-| PM | 00, 02, 03 |
-| TL | 00, 04, 05 |
+| PM | 01, 02, 03 |
+| TL | 01, 04, 05 |
 | ARCH | 05, 09, 10 |
 | 後端 DEV | 07, 08, 11 |
 | 前端 DEV | 12, 17 |
@@ -94,6 +95,7 @@ graph LR
 
 | 版本 | 日期 | 變更 |
 | :--- | :--- | :--- |
+| v3.2 | 2026-07-06 | 修正角色表幽靈「00」引用（改指 01 workflow_manual）；收錄 output_style.md 至階段 0 |
 | v3.1 | 2026-05-26 | 模板 05 升 v2.0：依實戰回灌補齊 C4 嚴格規則、命名防呆、Sequence/Deployment 必填、DDD 戰略+戰術雙層、跨文件一致性 checklist |
 | v3.0 | 2026-03-16 | 全面精簡優化，移除冗餘的 01_cookbook，統一繁中 |
 | v2.1 | 2025-10-03 | 新增 17_frontend_information_architecture |
